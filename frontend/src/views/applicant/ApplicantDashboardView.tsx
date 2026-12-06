@@ -144,7 +144,7 @@ export default function ApplicantDashboardView() {
                 </div>
             </div>
 
-            <div className='grid grid-cols-1 items-start gap-6 lg:min-h-0 lg:flex-1 lg:grid-cols-12'>
+            <div className='grid grid-cols-1 items-start gap-6 lg:min-h-0 lg:flex-1 lg:grid-cols-12 lg:items-stretch'>
                 <section className='flex min-h-0 flex-col rounded-lg border border-(--border-line) bg-(--bg-canvas) lg:col-span-5'>
                     <div className='flex shrink-0 items-center justify-between border-b border-(--border-line) px-6 py-4'>
                         <h3 className='font-grotesque font-bold text-2xl text-(--text-main) flex items-center gap-2'>

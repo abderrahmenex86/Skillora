@@ -70,7 +70,7 @@ export default function RecruiterPositionsView() {
                 <div className='text-xs text-(--text-sub)'>
                     Loading position pipelines...
                 </div>
-            :   <div className='grid min-h-0 items-start gap-6 lg:flex-1 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]'>
+            :   <div className='grid min-h-0 items-start gap-6 lg:flex-1 lg:items-stretch lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]'>
                     <section className='flex min-h-0 flex-col'>
                         <h3 className='mb-3 flex shrink-0 items-center gap-2 font-grotesque font-bold text-2xl text-(--text-main)'>
                             <span className='w-2 h-2 rounded-full bg-forest dark:bg-forest-dark' />{' '}
